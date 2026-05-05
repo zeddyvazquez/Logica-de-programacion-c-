@@ -1,0 +1,4 @@
+comando de bash
+ls -ld c++: para ver los permisos de la carpeta c++
+sudo chown -R zeddy:zeddy /home/zeddy/Documentos/programacion/c++: para cambiar los permisos de la carpeta c++
+
