@@ -1,4 +1,4 @@
-//Sumar los primeros 100 numeros naturales y mostrar el resultado en pantalla
+//Programa que suma los primeros 100 numeros naturales y muestra el resultado en pantalla
 
 #include <iostream>
 #include <cstdlib>

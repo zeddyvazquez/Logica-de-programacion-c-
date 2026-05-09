@@ -1,4 +1,4 @@
-//Programa que te dice cuantas vocales tiene una palabra introducida por el usuario
+//Programa que solicita una palabra al usuario y calcula cuantas vocales tiene la palabra y el resultado lo muestra en pantalla
 
 #include <iostream>
 #include <string>
@@ -26,9 +26,9 @@ else if ((parte == "A") || (parte == "E") || (parte == "I") || (parte == "O") ||
 voc = voc + 1;
 
 }
-else {
-voc;
-}
+/*else {
+voc;           El else se puede quitar ya que no requerimos afuerza el elsepor eso lo comente de igual forma si lo dejo no afecta pero es mejor quitarlo
+}*/
 count++;
 }
 std::cout << "La palabra " << pal << " tiene: " << voc << " vocales" << std::endl;

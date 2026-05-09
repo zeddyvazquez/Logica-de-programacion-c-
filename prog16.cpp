@@ -1,4 +1,4 @@
-//Programa con Strings en C++
+//Programa que concatena dos string saludo y nombre y el resultado lo muestra en pantalla
 
 #include <iostream>
 #include <string>

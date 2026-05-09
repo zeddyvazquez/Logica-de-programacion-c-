@@ -1,4 +1,4 @@
-//Generar las 10 tablas de multiplicar del 1 al 10
+//Programa que genera las 10 tablas de multiplicar del 1 al 10
 #include <iostream>
 #include <cstdlib>
 

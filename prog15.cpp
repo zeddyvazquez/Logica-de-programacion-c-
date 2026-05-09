@@ -1,4 +1,4 @@
-//Programa que calcula la tabla de verdad de NOT
+//Programa que calcula la tabla de verdad de NOT mediante la solicitud de entrada de valor por el usuario
 #include <iostream>
 #include <cstdlib>
 

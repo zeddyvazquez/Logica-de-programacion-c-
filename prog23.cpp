@@ -6,7 +6,7 @@
 
 int main() {
 
-std::string pal1, pal2, part1, part2;
+std::string pal1, pal2;
 int cont1, cont2, num1, num2;
 system("clear");
 system("tput setaf 10");
@@ -19,7 +19,7 @@ std::cin >> pal2;
 num1 = pal1.length() - 1;
 num2 = pal2.length() - 1;
 
-if (num1  = num2) {
+if (num1  == num2) {
 
 cont1 = 0;
 while (cont1 <= num1) {
@@ -57,11 +57,12 @@ cont2++;
 
 }
 
-//cont while2
+//fin del while2
 }
 
 cont1++;
 
+//fin del while1
 }
 
 //fin del if

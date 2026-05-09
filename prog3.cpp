@@ -1,21 +1,19 @@
-//Porgrama que calcula si un numero es par o impar
+//Porgrama que solicita un numero al usuario y calcula si es par o impar y muestra el resultado en pantalla
 
 #include <iostream>
 #include <cstdlib>
 int main (){
 
-int num, res;
+int num;
 
 system("tput setaf 75");
 system("clear");
 std::cout << "Ingresa el numero\n";
 std::cin >> num;
 
-res= num%2;
-
 system("clear");
 
-if (res == 0) {
+if (num%2 == 0) {
 
 std::cout << "El numero " << num << " es par " << std::endl;
 

@@ -3,46 +3,41 @@
 #include <string>
 #include <cstdlib>
 
-
 int main() {
 
-
 std::string pal;
-int num, res, cont;
+int num, cont;
 system("clear");
 system("tput setaf 45");
 std::cout << "Ingresa la palabra: " << std::endl;
 std::cin >> pal;
 
-num = pal.length();
-res = num - 1;
+num = pal.length() - 1;
 
 cont = 0;
-while (cont <= res) {
+while (cont <= num) {
 
-if (pal.substr(cont,1) == pal.substr(res,1)) {
+if (pal.substr(cont,1) == pal.substr(num,1)) {
 
-if (cont = res) {
+if (cont = num) {
 std::cout << "Es palindromo" << std::endl;
-cont++;
+cont = num + 1;
 }
 
 else {
+num = num - 1;
 cont++;
-res = res - 1;
-
 }
 
 }
 
 else {
 std::cout << "No es palindromo" << std::endl;
-cont = res + 1;
+cont = num + 1;
 }
 
 }
 system("tput sgr0");
+
 return 0;
-
 }
-

@@ -1,4 +1,4 @@
-//Programa que calcula la tabla de verdad de NOR que es la negacion de OR y la muestra en pantalla
+//Programa que calcula la tabla de verdad de NOR que es la negacion de OR y la muestra en pantalla mediante la solicitud de valores de entrada al usuario
 #include <iostream>
 #include <cstdlib>
 

@@ -1,4 +1,4 @@
-//Programa que calcula la edad del usuario a partir de su fecha de nacimiento y la mustra en pantalla
+//Programa que calcula la edad del usuario a partir del ingreso del año de nacimineto y la mustra en pantalla
 #include <iostream>
 #include <cstdlib>
 

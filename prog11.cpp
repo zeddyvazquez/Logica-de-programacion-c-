@@ -1,4 +1,4 @@
-//Programa que calcula la tabla de verdad AND
+//Programa que calcula la tabla de verdad AND solicitando valores de entrada al usuario
 #include <iostream>
 #include <cstdlib>
 

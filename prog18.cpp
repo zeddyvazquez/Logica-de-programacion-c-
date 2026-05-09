@@ -1,4 +1,4 @@
-//Programa que muestra la palabra PERRO letra por letra y tambien dice cuantos caracteres tiene la palabra con que letra empieza y con cual termina
+//Programa que muestra la palabra PERRO letra por letra de manera vertical y tambien dice cuantos caracteres tiene la palabra con que letra empieza y con cual termina
 #include <iostream>
 #include <string>
 #include <cstdlib>

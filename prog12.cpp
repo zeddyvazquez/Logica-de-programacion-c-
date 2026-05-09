@@ -1,4 +1,4 @@
-//Programa que calcula la tabla de verdad NAND que es la negacion de AND
+//Programa que calcula la tabla de verdad NAND que es la negacion de AND mediante la solicitud de entrada de valores al usuario
 #include <iostream>
 #include <cstdlib>
 

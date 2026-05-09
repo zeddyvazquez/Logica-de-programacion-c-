@@ -14,9 +14,9 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="9587R7vXkjZx_YZn3Ajg-3" parent="1" style="html=1;strokeWidth=2;shape=manualInput;whiteSpace=wrap;rounded=1;size=26;arcSize=11;" value="Ingresa el nombre" vertex="1">
-          <mxGeometry height="100" width="180" x="312" y="298" as="geometry" />
+          <mxGeometry height="82" width="180" x="312" y="298" as="geometry" />
         </mxCell>
-        <mxCell id="9587R7vXkjZx_YZn3Ajg-4" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="name" vertex="1">
+        <mxCell id="9587R7vXkjZx_YZn3Ajg-4" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="string name, saludo = Hola" vertex="1">
           <mxGeometry height="60" width="210" x="281" y="180" as="geometry" />
         </mxCell>
         <mxCell id="9587R7vXkjZx_YZn3Ajg-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
@@ -27,21 +27,21 @@
         </mxCell>
         <mxCell id="9587R7vXkjZx_YZn3Ajg-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="402.5" y="398" as="sourcePoint" />
-            <mxPoint x="402.5" y="468" as="targetPoint" />
+            <mxPoint x="401.5" y="380" as="sourcePoint" />
+            <mxPoint x="401.5" y="450" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="9587R7vXkjZx_YZn3Ajg-7" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.display;whiteSpace=wrap;" value="saludo + nombre" vertex="1">
-          <mxGeometry height="70" width="160" x="313" y="470" as="geometry" />
+          <mxGeometry height="70" width="160" x="312" y="450" as="geometry" />
         </mxCell>
         <mxCell id="9587R7vXkjZx_YZn3Ajg-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="401.5" y="540" as="sourcePoint" />
-            <mxPoint x="401.5" y="610" as="targetPoint" />
+            <mxPoint x="401.5" y="520" as="sourcePoint" />
+            <mxPoint x="401.5" y="590" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="9587R7vXkjZx_YZn3Ajg-9" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="Fin" vertex="1">
-          <mxGeometry height="60" width="100" x="352" y="610" as="geometry" />
+          <mxGeometry height="60" width="100" x="350" y="590" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

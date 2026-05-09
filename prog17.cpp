@@ -1,4 +1,4 @@
-//Programa para contar el numero de caracteres en una cadena se usa size o length
+//Programa para contar el numero de caracteres en una cadena se usa size o length y mostrarlo en pantalla
 #include <iostream>
 #include <string>
 #include <cstdlib>

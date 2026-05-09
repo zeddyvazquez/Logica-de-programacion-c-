@@ -1,4 +1,4 @@
-//Programa que calcula la tabla de verdad de OR y la muestra en pantalla
+//Programa que calcula la tabla de verdad de OR y la muestra en pantalla mediante la solicitud de entrada de valores al usuario
 #include <iostream>
 #include <cstdlib>
 
