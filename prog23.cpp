@@ -49,7 +49,7 @@ if ((cont1 == num1) && (cont2 == num2)) {
 
 std::cout << "No es anagrama" << std::endl;
 cont2 = num2 + 1;
-cont1 = num1 + 1;
+//cont1 = num1 + 1;
 }
 else {
 cont2++;
@@ -74,9 +74,7 @@ std::cout << "No es anagrama" << std::endl;
 
 }
 
-
 system("tput sgr0");
 return 0;
 
 }
-
