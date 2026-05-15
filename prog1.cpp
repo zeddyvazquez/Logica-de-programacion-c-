@@ -9,22 +9,26 @@
 
 int main (){
 
-system("tput setaf 10");
-std::string name;
+    system("tput setaf 10");
+    
+    std::string name;
 
-system("clear");
-std::cout << "Igresa el nombre:\n";
-std::cin >> name;
-system("clear");
-std::cout << "Hola " << name << std::endl;
+    system("clear");
+    
+    std::cout << "Igresa el nombre:\n";
+    std::cin >> name;
 
-sleep(5);  //pausa la pantalla 3 seg
+    system("clear");
 
-system("tput sgr0");  //regresa el color por default
+    std::cout << "Hola " << name << std::endl;
 
-system("clear");
+    sleep(5);  //pausa la pantalla 3 seg
 
-return 0;
+    system("tput sgr0");  //regresa el color por default
+
+    system("clear");
+
+    return 0;
 
 }
 

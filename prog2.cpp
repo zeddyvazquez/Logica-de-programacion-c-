@@ -6,22 +6,25 @@
 
 int main() {
 
-system("tput setaf 45");
+    system("tput setaf 45");
+    system("clear");
 
-system("clear");
-int num1, num2, res;
-std::cout << "ingresa el primer numero:\n";
-std::cin >> num1;
+    int num1, num2, res;
+    std::cout << "ingresa el primer numero:\n";
+    std::cin >> num1;
 
-std::cout << "Ingresa el segundo numero:\n";
-std::cin >> num2;
+    std::cout << "Ingresa el segundo numero:\n";
+    std::cin >> num2;
 
-res= num1 + num2;
-system("clear");
-std::cout << "El resultado de sumar " << num1 <<  " y " << num2 << " es: " << res << std::endl;
-sleep(5);
-system("tput sgr0");
+    res= num1 + num2;
+    
+    system("clear");
+    std::cout << "El resultado de sumar " << num1 <<  " y " << num2 << " es: " << res << std::endl;
+    
+    sleep(5);
+    
+    system("tput sgr0");
 
-return 0;
+    return 0;
 
 }

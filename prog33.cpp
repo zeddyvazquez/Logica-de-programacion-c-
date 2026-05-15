@@ -3,16 +3,20 @@
 #include <cstdlib>
 
 int main() {
-system("clear");
-system("tput setaf 14");
-double res, num, pi = 3.14159265358979323846;
 
-std::cout << "Ingresa la medida del radio del circulo: " << std::endl;
-std::cin >> num;
+    system("clear");
+    system("tput setaf 14");
 
-res = (pi * num) * 2;
+    double res, num, pi = 3.14159265358979323846;
 
-std::cout << "El perimetro del circulo es de: " << res << std::endl;
-system("tput sgr0");
-return 0;
+    std::cout << "Ingresa la medida del radio del circulo: " << std::endl;
+    std::cin >> num;
+
+    res = (pi * num) * 2;
+
+    std::cout << "El perimetro del circulo es de: " << res << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }

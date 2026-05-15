@@ -3,25 +3,26 @@
 #include <cstdlib>
 
 int main() {
-int a, b;
-system("clear");
-system("tput setaf 10");
-std::cout << "Ingresa la entrada A:" << std::endl;
-std::cin >> a;
 
-std::cout << "Ingresa la entrada B:" << std::endl;
-std::cin >> b;
+    int a, b;
+    system("clear");
+    system("tput setaf 10");
 
-if  (!(a == 1 && b == 1)) {
+    std::cout << "Ingresa la entrada A:" << std::endl;
+    std::cin >> a;
 
-std::cout << "Salida !(A && B) es: 1" << std::endl;
+    std::cout << "Ingresa la entrada B:" << std::endl;
+    std::cin >> b;
 
-}
+    if  (!(a == 1 && b == 1)) { 
+        std::cout << "Salida !(A && B) es: 1" << std::endl;
+    }
 
-else {
-std::cout << "Salida !(A && B) es: 0" << std::endl;
-}
+    else {
+        std::cout << "Salida !(A && B) es: 0" << std::endl;
+    }
 
-system("tput sgr0");
-return 0;
+    system("tput sgr0");
+
+    return 0;
 }

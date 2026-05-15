@@ -4,31 +4,35 @@
 #include <cstdlib>
 
 int main() {
-system("tput setaf 45");
-system("clear");
-int num, res;
-std::cout << "Ingresa un numero:\n";
-std::cin >> num;
 
-system("clear");
+    system("tput setaf 45");
+    system("clear");
 
-int cont=1;
+    int num, res;
 
-while (cont <= 10) {
+    std::cout << "Ingresa un numero:\n";
+    std::cin >> num;
 
-res= num * cont;
+    system("clear");
 
-std::cout << num << " X " << cont << " = " << res << std::endl;
+    int cont=1;
 
-cont++;
+    while (cont <= 10) {
 
-}
+        res= num * cont;
+
+        std::cout << num << " X " << cont << " = " << res << std::endl;
+
+        cont++;
+
+    }
 
 
-std::cout << "\nPress Ctrl + C ..." << std::endl;
-system("tput sgr0");
-system("sleep 200");
-system("clear");
+    std::cout << "\nPress Ctrl + C ..." << std::endl;
 
-return 0;
+    system("tput sgr0");
+    system("sleep 200");
+    system("clear");
+
+    return 0;
 }

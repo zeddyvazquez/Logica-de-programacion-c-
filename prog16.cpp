@@ -6,15 +6,16 @@
 
 int main() {
 
+    std::string saludo = "Hola";
+    std::string nombre = "Mundo";
+    std::string mensaje = saludo + nombre;
 
-std::string saludo = "Hola";
-std::string nombre = "Mundo";
-std::string mensaje = saludo + nombre;
-system("clear");
-system("tput setaf 75");
-std::cout << mensaje << std::endl;
+    system("clear");
+    system("tput setaf 75");
 
-system("tput sgr0");
+    std::cout << mensaje << std::endl;
+
+    system("tput sgr0");
+
 return 0;
-
 }

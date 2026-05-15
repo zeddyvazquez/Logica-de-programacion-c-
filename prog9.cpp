@@ -3,30 +3,30 @@
 #include <cstdlib>
 
 int main() {
-system("tput setaf 10");
-system("clear");
-int a=0, b=1, c;
 
-std::cout << a << std::endl;
+    system("tput setaf 10");
+    system("clear");
 
-int count=0;
+    int a=0, b=1, c;
 
-while (count <= 11) {
+    std::cout << a << std::endl;
 
-c=a+b;
+    int count=0;
 
-std::cout << c << std::endl;
+    while (count <= 11) {
 
-b=a;
-a=c;
+        c=a+b;
 
-count++;
+        std::cout << c << std::endl;
 
-}
+        b=a;
+        a=c;
 
+        count++;
 
+    }
 
+    system("tput sgr0");
 
-system("tput sgr0");
-return 0;
+    return 0;
 }

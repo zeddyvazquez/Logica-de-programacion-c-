@@ -4,29 +4,25 @@
 
 int main() {
 
-int a, b;
-system("clear");
-system("tput setaf 45");
-std::cout << "Ingresa la entrada A:" << std::endl;
-std::cin >> a;
+    int a, b;
+    system("clear");
+    system("tput setaf 45");
 
-std::cout << "Ingresa la entrada B:" << std::endl;
-std::cin >> b;
+    std::cout << "Ingresa la entrada A:" << std::endl;
+    std::cin >> a;
 
-if (a == 1 || b == 1) {
+    std::cout << "Ingresa la entrada B:" << std::endl;
+    std::cin >> b;
 
-std::cout << "La salida de A || B es: 1" << std::endl;
+    if (a == 1 || b == 1) {
+        std::cout << "La salida de A || B es: 1" << std::endl;
+    }
 
-}
+    else {
+        std::cout << "La salida de A || B es: 0" << std::endl;
+    }
 
-else {
-std::cout << "La salida de A || B es: 0" << std::endl;
+    system("tput sgr0");
 
-}
-
-
-system("tput sgr0");
-
-return 0;
-
+    return 0;
 }

@@ -4,25 +4,28 @@
 
 int main() {
 
-system("tput setaf 45");
-int res;
+    system("tput setaf 45");
+    int res;
 
-int count1=1;
-while (count1 <= 10) {
-int count2=1;
-while (count2 <= 10) {
+    int count1=1;
+    while (count1 <= 10) {
 
-res=count1*count2;
+        int count2=1;
+        while (count2 <= 10) {
 
-std::cout << count1 << " X " << count2 << " = " << res << std::endl;
+            res=count1*count2;
 
-count2++;
-}
-std::cout << "" << std::endl;
+            std::cout << count1 << " X " << count2 << " = " << res << std::endl;
 
-count1++;
+            count2++;
+        }
 
-}
-system("tput sgr0");
-return 0;
+        std::cout << "" << std::endl;
+
+        count1++;
+    }
+
+    system("tput sgr0");
+
+    return 0;
 }

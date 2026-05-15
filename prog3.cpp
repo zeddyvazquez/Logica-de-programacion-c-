@@ -4,30 +4,29 @@
 #include <cstdlib>
 int main (){
 
-int num;
+    int num;
 
-system("tput setaf 75");
-system("clear");
-std::cout << "Ingresa el numero\n";
-std::cin >> num;
+    system("tput setaf 75");
+    system("clear");
 
-system("clear");
+    std::cout << "Ingresa el numero\n";
+    std::cin >> num;
 
-if (num%2 == 0) {
+    system("clear");
 
-std::cout << "El numero " << num << " es par " << std::endl;
+    if (num%2 == 0) {
 
-}
+        std::cout << "El numero " << num << " es par " << std::endl;
+    }
 
-else {
-std::cout << "El numero " << num << " es impar " << std::endl;
+    else {
+        std::cout << "El numero " << num << " es impar " << std::endl;
+    }
 
-}
+    system("sleep 5");
+    system("tput sgr0");
+    system("clear");
 
-system("sleep 5");
-
-system("tput sgr0");
-system("clear");
-return 0;
+    return 0;
 
 }

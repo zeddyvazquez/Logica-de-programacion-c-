@@ -5,39 +5,42 @@
 
 int main() {
 
-std::string pal;
-int num, cont;
-system("clear");
-system("tput setaf 45");
-std::cout << "Ingresa la palabra: " << std::endl;
-std::cin >> pal;
+    std::string pal;
+    int num, cont;
 
-num = pal.length() - 1;
+    system("clear");
+    system("tput setaf 45");
 
-cont = 0;
-while (cont <= num) {
+    std::cout << "Ingresa la palabra: " << std::endl;
+    std::cin >> pal;
 
-if (pal.substr(cont,1) == pal.substr(num,1)) {
+    num = pal.length() - 1;
 
-if (cont = num) {
-std::cout << "Es palindromo" << std::endl;
-cont = num + 1;
-}
+    cont = 0;
+    while (cont <= num) {
 
-else {
-num = num - 1;
-cont++;
-}
+        if (pal.substr(cont,1) == pal.substr(num,1)) {
 
-}
+            if (cont = num) {
+                std::cout << "Es palindromo" << std::endl;
+                cont = num + 1;
+            }
 
-else {
-std::cout << "No es palindromo" << std::endl;
-cont = num + 1;
-}
+            else {
+                num = num - 1;
+                cont++;
+            }
 
-}
-system("tput sgr0");
+        }
 
-return 0;
+        else {
+            std::cout << "No es palindromo" << std::endl;
+            cont = num + 1;
+        }
+
+    }
+
+    system("tput sgr0");
+
+    return 0;
 }

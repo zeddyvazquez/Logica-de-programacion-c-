@@ -4,20 +4,23 @@
 #include <cstdlib>
 
 int main() {
-system("clear");
-system("tput setaf 13");
-double res, b, h;
 
-std::cout << "Ingresa la base del rectangulo: " << std::endl;
-std::cin >> b;
+    system("clear");
+    system("tput setaf 13");
 
-std::cout << "Ingresa la altura: " << std::endl;
-std::cin >> h;
+    double res, b, h;
 
-res = b * h;
+    std::cout << "Ingresa la base del rectangulo: " << std::endl;
+    std::cin >> b;
 
-std::cout << "El area del rectangulo es: " << res << std::endl;
+    std::cout << "Ingresa la altura: " << std::endl;
+    std::cin >> h;
 
-system("tput sgr0");
-return 0;
+    res = b * h;
+
+    std::cout << "El area del rectangulo es: " << res << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }

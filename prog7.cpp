@@ -3,18 +3,19 @@
 #include <cstdlib>
 
 int main() {
-system("clear");
-int anioNac, edad;
-system("tput setaf 11");
 
-std::cout << "Ingresa tu año de nacimiento: " << std::endl;
-std::cin >> anioNac;
+    system("clear");
+    system("tput setaf 11");
 
-edad=2026-anioNac;
+    int anioNac, edad;
+    std::cout << "Ingresa tu año de nacimiento: " << std::endl;
+    std::cin >> anioNac;
 
-std::cout << "Tienes: " << edad << " Años" << std::endl;
+    edad=2026-anioNac;
 
-system("tput sgr0");
+    std::cout << "Tienes: " << edad << " Años" << std::endl;
 
-return 0;
+    system("tput sgr0");
+
+    return 0;
 }

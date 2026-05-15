@@ -6,75 +6,79 @@
 
 int main() {
 
-std::string pal1, pal2;
-int cont1, cont2, num1, num2;
-system("clear");
-system("tput setaf 10");
-std::cout << "Ingresa la primera palabra: " << std::endl;
-std::cin >> pal1;
+    std::string pal1, pal2;
+    int cont1, cont2, num1, num2;
 
-std::cout << "Ingresa la segunda palabra: " << std::endl;
-std::cin >> pal2;
+    system("clear");
+    system("tput setaf 10");
 
-num1 = pal1.length() - 1;
-num2 = pal2.length() - 1;
+    std::cout << "Ingresa la primera palabra: " << std::endl;
+    std::cin >> pal1;
 
-if (num1  == num2) {
+    std::cout << "Ingresa la segunda palabra: " << std::endl;
+    std::cin >> pal2;
 
-cont1 = 0;
-while (cont1 <= num1) {
+    num1 = pal1.length() - 1;
+    num2 = pal2.length() - 1;
 
-cont2 = 0;
-while (cont2 <= num2) {
+    if (num1  == num2) {
 
-if (pal1.substr(cont1,1) == pal2.substr(cont2,1)) {
+        cont1 = 0;
+        while (cont1 <= num1) {
 
-if (cont1 == num1) {
+            cont2 = 0;
+            while (cont2 <= num2) {
 
-std::cout << "Es anagrama" << std::endl;
-cont2 = num2 + 1;
+                if (pal1.substr(cont1,1) == pal2.substr(cont2,1)) {
 
-}
+                    if (cont1 == num1) {
 
-else {
+                        std::cout << "Es anagrama" << std::endl;
+                        cont2 = num2 + 1;
 
-cont2++;
-}
+                    }
 
-}
+                else {
 
-else {
+                    cont2++;
+                }
 
-if ((cont1 == num1) && (cont2 == num2)) {
+                }
 
-std::cout << "No es anagrama" << std::endl;
-cont2 = num2 + 1;
-//cont1 = num1 + 1;
-}
-else {
-cont2++;
-}
+    else {
 
-}
+        if ((cont1 == num1) && (cont2 == num2)) {
 
-//fin del while2
-}
+            std::cout << "No es anagrama" << std::endl;
+            cont2 = num2 + 1;
+            //cont1 = num1 + 1;
+        }
 
-cont1++;
+    else {
+        cont2++;
+    }
 
-//fin del while1
-}
+    }
 
-//fin del if
-}
+                //fin del while2
+            }
 
-else {
+        cont1++;
 
-std::cout << "No es anagrama" << std::endl;
+            //fin del while1
+        }
 
-}
+        //fin del if
+    }
 
-system("tput sgr0");
-return 0;
+    else {
+
+        std::cout << "No es anagrama" << std::endl;
+
+    }
+
+    system("tput sgr0");
+
+    return 0;
 
 }

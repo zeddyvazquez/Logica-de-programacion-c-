@@ -4,23 +4,23 @@
 
 int main() {
 
-int a;
+    int a;
 
-system("clear");
-system("tput setaf 10");
-std::cout << "Ingresa la entrada A:" << std::endl;
-std::cin >> a;
+    system("clear");
+    system("tput setaf 10");
 
-if (!(a == 1)) {
-std::cout << "La salida !A es: 1" << std::endl;
+    std::cout << "Ingresa la entrada A:" << std::endl;
+    std::cin >> a;
 
-}
+    if (!(a == 1)) {
+        std::cout << "La salida !A es: 1" << std::endl;
+    }
 
-else {
-std::cout << "La Salida !A es: 0" << std::endl;
-}
+    else {
+        std::cout << "La Salida !A es: 0" << std::endl;
+    }
 
-system("tput sgr0");
-return 0;
+    system("tput sgr0");
 
+    return 0;
 }

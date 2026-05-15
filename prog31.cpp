@@ -3,14 +3,19 @@
 
 int main() {
 
-double res, l;
+    system("clear");
+    system("tput setaf 10");
 
-std::cout << "Ingresa la media de un lado del cuadrado: " << std::endl;
-std::cin >> l;
+    double res, l;
 
-res = l * 4;
+    std::cout << "Ingresa la media de un lado del cuadrado: " << std::endl;
+    std::cin >> l;
 
-std::cout << "El perimetro del cuadrado es de: " << res << std::endl;
+    res = l * 4;
 
-return 0;
+    std::cout << "El perimetro del cuadrado es de: " << res << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }

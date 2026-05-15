@@ -3,21 +3,23 @@
 #include <cstdlib>
 
 int main() {
-system("clear");
-system("tput setaf 6");
-double res, b, h;
 
-std::cout << "Ingresa la base: " << std::endl;
-std::cin >> b;
+    system("clear");
+    system("tput setaf 6");
 
-std::cout << "Ingresa la altura: " << std::endl;
-std::cin >> h;
+    double res, b, h;
 
-res = (b + h) * 2;
+    std::cout << "Ingresa la base: " << std::endl;
+    std::cin >> b;
 
-std::cout << "El perimetro del rectangulo es de: " << res << std::endl;
+    std::cout << "Ingresa la altura: " << std::endl;
+    std::cin >> h;
 
-system("tput sgr0");
+    res = (b + h) * 2;
 
-return 0;
+    std::cout << "El perimetro del rectangulo es de: " << res << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }

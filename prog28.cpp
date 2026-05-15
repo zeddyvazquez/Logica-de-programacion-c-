@@ -4,17 +4,21 @@
 #include <cmath>
 
 int main () {
-system("clear");
-system("tput setaf 75");
-double num, pi = 3.14159265358979323846, res;
 
-std::cout << "Ingresa el radio del circulo" << std::endl;
-std::cin >> num;
+    system("clear");
+    system("tput setaf 75");
 
-res = pow((pi * num),2);
+    double num, pi = 3.14159265358979323846, res;
 
-std::cout << "El area del circulo es: " << res << std::endl;
-system("tput sgr0");
-return 0;
+    std::cout << "Ingresa el radio del circulo" << std::endl;
+    std::cin >> num;
+
+    res = pow((pi * num),2);
+
+    std::cout << "El area del circulo es: " << res << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }
 

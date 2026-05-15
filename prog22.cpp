@@ -7,29 +7,31 @@
 
 int main() {
 
-std::string pal, part;
-int num, cont;
+    std::string pal, part;
+    int num, cont;
 
-system("clear");
-system("tput setaf 75");
-std::cout << "Ingresa la palabra" << std::endl;
-std::cin >> pal;
-system("clear");
-num = pal.length() - 1;
+    system("clear");
+    system("tput setaf 75");
 
-cont = num;
+    std::cout << "Ingresa la palabra" << std::endl;
+    std::cin >> pal;
+    
+    system("clear");
+    
+    num = pal.length() - 1;
 
-while (cont >= 0) {
+    cont = num;
+    while (cont >= 0) {
 
-part = pal.substr(cont,1);
+        part = pal.substr(cont,1);
 
-std::cout << part << "";
-cont--;
+        std::cout << part << "";
+        cont--;
+    }
+
+    std::cout << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }
-
-std::cout << std::endl;
-system("tput sgr0");
-return 0;
-
-}
-

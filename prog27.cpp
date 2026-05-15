@@ -4,24 +4,28 @@
 
 int main() {
 
-int a, b, c, num;
-system("clear");
-system("tput setaf 45");
-std::cout << "Ingresa el numero: " << std::endl;
-std::cin >> num;
+    int a, b, c, num;
 
-a = num;
-b = num - 1;
+    system("clear");
+    system("tput setaf 45");
 
-while (b > 1) {
+    std::cout << "Ingresa el numero: " << std::endl;
+    std::cin >> num;
 
-c = a * b;
-a = c;
+    a = num;
+    b = num - 1;
 
-b--;
-}
+    while (b > 1) {
 
-std::cout << "El factorial de !" << num << " es: " << c << std::endl;
-system("tput sgr0");
-return 0;
+        c = a * b;
+        a = c;
+
+        b--;
+    }
+
+    std::cout << "El factorial de !" << num << " es: " << c << std::endl;
+
+    system("tput sgr0");
+
+    return 0;
 }
