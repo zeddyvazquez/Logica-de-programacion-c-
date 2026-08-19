@@ -1,4 +1,4 @@
-//Programa que genera un relog solicitando al usuario ls horas y los minutos
+//Programa que genera un reloj solicitando al usuario las horas y los minutos
 #include <iostream>
 #include <cstdlib>
 #include <unistd.h>
